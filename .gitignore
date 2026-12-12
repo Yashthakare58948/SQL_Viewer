@@ -1,0 +1,9 @@
+/target
+**/node_modules
+/frontend/dist
+/sqlite-viewer.exe
+/sample.db
+*.db-journal
+*.db-wal
+.env
+.DS_Store
